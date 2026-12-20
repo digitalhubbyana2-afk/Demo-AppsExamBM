@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Genius Exam Bahasa Melayu – Demo</title>
+<meta name="claude:search" content="Demo interaktif app latihan dan simulasi peperiksaan Bahasa Melayu Tingkatan 1-5 (Genius Exam Sekolah Menengah). Cuba latihan topik Peribahasa dan Simulasi UASA Set 1; kandungan lain berkunci. Reka bentuk mudah alih untuk promosi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#eef2fb;--navy:#0b1730;--tx:#13203f;--mut:#5b6784;--bl:#3558d6;--gr:#0b8275;--chip:#e6edfb;--ch2:#2b4590;--bd:#d5dcec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#dfe5f3;font-family:Nunito,system-ui,sans-serif;color:var(--tx)}
+#wrap{max-width:460px;min-height:100vh;margin:0 auto;background:var(--bg);position:relative}
+.demo-bar{background:#fff3d6;color:#7a4b00;font-size:12.5px;padding:7px 12px;display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:600}
+.demo-bar a{background:#f59e0b;color:#fff;text-decoration:none;padding:5px 10px;border-radius:99px;font-weight:800;white-space:nowrap}
+header{background:var(--navy);color:#fff;display:flex;align-items:center;gap:12px;padding:14px 16px}
+.ge{width:44px;height:44px;border-radius:12px;background:#d6f7e6;color:#0a7a52;font-weight:800;display:grid;place-items:center}
+header small{display:block;font-size:11px;letter-spacing:.14em;color:#a9b6d3;text-transform:uppercase;line-height:1.3}
+header b{font-size:18px;font-weight:700}
+header .ut{margin-left:auto;border:1px solid #51648f;background:none;color:#fff;border-radius:12px;padding:10px 16px;font:600 15px Nunito}
+main{padding:12px 12px 8px}
+button{font-family:inherit;cursor:pointer}
+.back{background:#e6edfb;color:var(--ch2);border:0;border-radius:10px;padding:10px 14px;font:700 15px Nunito}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#17306a,#2c53c4);color:#fff;border-radius:20px;padding:22px 20px;margin:12px 0}
+.hero:after{content:"BM";position:absolute;right:-6px;bottom:-34px;font-size:150px;font-weight:800;color:rgba(255,255,255,.08);line-height:1}
+.hero>*{position:relative;z-index:1}.hero small{letter-spacing:.14em;font-size:12px;font-weight:700;color:#a5e4ee;text-transform:uppercase}
+.hero h1{font-size:31px;margin:8px 0;font-weight:700}.hero p{margin:0 0 14px;font-size:16px;line-height:1.5;color:#dbe4fb}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pills span{background:rgba(255,255,255,.17);border-radius:99px;padding:7px 12px;font-size:13px;font-weight:600}
+h2{font-size:21px;font-weight:700;margin:22px 2px 10px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 8px rgba(30,50,110,.07);position:relative;border:1px solid transparent;text-align:left;color:inherit;font:inherit}
+button.card{width:100%}
+.lv b{display:block;font-size:30px;color:var(--bl);font-weight:800;margin-bottom:6px}.lv span,.sub{font-size:14px;color:var(--mut)}
+.lv h3,.tp h3{margin:0 0 6px;font-size:19px;font-weight:700}
+.tag{display:inline-block;background:var(--chip);color:var(--ch2);font-size:12px;font-weight:800;letter-spacing:.06em;border-radius:99px;padding:5px 11px;margin-bottom:8px}
+.lbl{position:absolute;top:10px;right:10px;font-size:10.5px;font-weight:800;letter-spacing:.05em;border-radius:99px;padding:4px 8px;display:flex;align-items:center;gap:4px}
+.lbl.d{background:#f59e0b;color:#fff}.lbl.k{background:#e3e7f1;color:#4a5570}
+.lk .in{opacity:.62}svg.l{width:12px;height:12px;fill:currentColor;vertical-align:-1px}
+.sm{background:#e6edfb;color:var(--ch2);border:0;border-radius:10px;padding:11px 8px;font:700 14px/1.25 Nunito;width:100%}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 14px}
+.g{background:var(--gr);color:#fff;border:0;border-radius:10px;padding:12px 16px;font:700 15px Nunito}
+.big{font-size:34px;font-weight:800;color:var(--gr)}
+select{width:100%;padding:12px;border-radius:8px;border:1px solid #bbb;background:#efefef;font:16px Nunito;margin:8px 0 12px}
+.note{background:#fff6df;border-left:4px solid #e0a82e;padding:11px 14px;border-radius:6px;font-size:14px;color:#6b4a00;margin:12px 0}
+footer{text-align:center;padding:30px 12px 10px;font-size:14px}footer b{display:block;font-size:15px;letter-spacing:.02em}
+.off{background:#e9eefb;text-align:center;padding:18px 24px;font-size:14px;color:#2a3558;margin-top:10px}
+.tm{display:inline-block;background:#0e1c3b;color:#fff;border-radius:10px;padding:9px 14px;font-weight:800;font-size:18px;margin:8px 0}
+.bar{height:8px;border-radius:9px;background:#d8e0f1;margin:8px 0}.bar i{display:block;height:100%;background:#0aa07f;border-radius:9px}
+.meta{font-size:14px;color:#33415f;padding:6px 0 10px;border-bottom:1px solid #dde3f2;margin-bottom:12px}
+.q{padding:16px}.qh{display:flex;gap:8px;align-items:center;margin-bottom:12px}.qh .c{background:var(--chip);color:var(--ch2);font-size:12.5px;font-weight:700;border-radius:99px;padding:5px 11px}.qh em{margin-left:auto;font-style:normal;color:var(--mut);font-size:15px}
+.q h4{font-size:18px;margin:0 0 14px;line-height:1.45;font-weight:700}
+.opt{display:flex;gap:12px;align-items:center;width:100%;background:#fff;border:1.5px solid var(--bd);border-radius:12px;padding:11px 12px;margin-bottom:10px;font:600 16px Nunito;text-align:left;color:var(--tx)}
+.opt i{font-style:normal;width:30px;height:30px;border-radius:8px;background:#e9eefb;display:grid;place-items:center;font-weight:800;flex:none}
+.opt.s{border-color:var(--bl);background:#e8f0ff}.opt.s i{background:var(--bl);color:#fff}
+textarea{width:100%;height:150px;border:1px solid #b9c2d6;border-radius:10px;padding:12px;font:16px Nunito;resize:vertical;color:var(--tx)}
+.cnt{font-size:13px;color:var(--mut);text-align:right;margin:4px 0 12px}
+.ans{background:#e8f6ee;border:1px solid #bfe3cd;border-radius:12px;padding:14px;margin-top:14px;font-size:16px;line-height:1.5}.ans small{display:block;margin-top:8px;color:#44564c;font-size:13.5px}
+.stim{background:#eef1fa;border:1px solid #dfe5f4;border-radius:10px;padding:12px 14px;margin-bottom:14px;line-height:1.5;font-size:15px}
+.nav{display:flex;justify-content:space-between;margin:14px 0}.nx{background:var(--bl);color:#fff;border:0;border-radius:10px;padding:12px 18px;font:700 16px Nunito}
+.nums{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.nums button{width:40px;height:40px;border-radius:10px;border:1px solid var(--bd);background:#fff;font:700 15px Nunito;color:var(--tx);position:relative}
+.nums .cur{border:2px solid var(--bl)}.nums .dn{background:#dfe9ff}.nums .kk{background:#eceff6;color:#98a2ba}
+.nums .kk svg{position:absolute;right:3px;top:3px;width:9px;height:9px;fill:#8a95ae}
+.ov{position:fixed;inset:0;background:rgba(10,18,40,.6);display:grid;place-items:center;padding:20px;z-index:50}
+.dlg{background:#fff;border-radius:16px;padding:24px;max-width:380px;width:100%}.dlg h3{margin:0 0 12px;font-size:21px}.dlg p{margin:0 0 18px;line-height:1.5}
+.dlg .bt{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}.ya{background:#1d9aa6;color:#fff;border:0;border-radius:10px;padding:12px 16px;font:700 16px Nunito}.ba{background:#e6edfb;color:var(--ch2);border:0;border-radius:10px;padding:12px 18px;font:700 16px Nunito}
+.wa{background:#25d366;color:#fff;text-decoration:none;border-radius:10px;padding:12px 16px;font:800 16px Nunito}
+.lockic{width:54px;height:54px;border-radius:50%;background:#e3e7f1;display:grid;place-items:center;margin:0 auto 12px;color:#4a5570}.lockic svg{width:26px;height:26px}
+.ctr{text-align:center}
+</style>
+</head>
+<body>
+<div id="wrap">
+<div class="demo-bar"><span>VERSI DEMO · Item berlabel <b>DEMO</b> boleh dicuba; item berkunci hanya dalam versi penuh.</span><a href="https://wa.me/60176016391?text=Saya%20berminat%20dengan%20Genius%20Exam%20Bahasa%20Melayu" target="_blank" rel="noopener">Beli</a></div>
+<header><div class="ge">GE</div><div><small>Genius Exam • Sekolah Menengah</small><b>Bahasa Melayu</b></div><button class="ut" onclick="go('home')">Utama</button></header>
+<main id="app"></main>
+<footer><b>TIARA EDUCATION CENTRE</b>© 2026 Tiara Education Centre · Hak Cipta Terpelihara.</footer>
+<div class="off">Fail aplikasi tersedia dalam cache. Sila uji buka semula tanpa internet.</div>
+</div>
+<script>
+const L='<svg class="l" viewBox="0 0 24 24"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zm-7-2a2 2 0 0 1 4 0v2h-4z"/></svg>';
+const LK='<span class="lbl k">'+L+'KUNCI</span>',DM='<span class="lbl d">DEMO</span>';
+const $=s=>document.querySelector(s),app=$('#app');
+let view='home',Q=null,sessions=[{t:'Peribahasa • Tingkatan 2',s:'0/30 dijawab'}],tmr=null;
+const topics=['Golongan kata dan imbuhan','Sintaksis dan penyuntingan','Peribahasa','Morfologi','Penyuntingan','Sintaksis'];
+const defs={
+ topic:{title:'Peribahasa',n:30,qs:[
+  {t:'Peribahasa',m:1,open:1,q:'Apakah maksud simpulan bahasa “rambang mata” apabila seseorang melihat banyak pilihan barangan?',a:'Sukar membuat pilihan kerana tertarik kepada banyak benda.',e:'Rambang mata merujuk kesukaran memilih antara pelbagai pilihan yang menarik.'},
+  {t:'Peribahasa',m:1,open:1,q:'Apakah simpulan bahasa yang menggambarkan tulisan seseorang yang sukar dibaca kerana bentuk hurufnya tidak kemas?',a:'cakar ayam',e:'Cakar ayam ialah kiasan bagi tulisan yang buruk atau sukar dibaca.'}]},
+ k1:{lab:'UASA • Tingkatan 2 • Set 1 • Kertas 1',n:24,secs:5400,qs:[
+  {t:'Bahagian A',m:1,q:'Kami menerima hadiah itu ___ pihak sekolah.',o:['pada','ke','daripada','dari'],c:2},
+  {t:'Bahagian A',m:1,q:'Para peserta ___ di dewan pada pukul lapan.',o:['berkumpul','mengumpul','dikumpulkan oleh','pengumpulan'],c:0}]},
+ k2:{lab:'UASA • Tingkatan 2 • Set 1 • Kertas 2',n:4,secs:3600,qs:[
+  {t:'Bahagian A',m:10,open:1,ex:1,stim:'Bahan rangsangan – peta minda (teks)<br>Gaya hidup sihat: makanan seimbang • aktiviti fizikal • tidur mencukupi • urus tekanan',q:'Berdasarkan maklumat dalam peta minda, tulis sebuah karangan pendek tentang gaya hidup sihat. Panjangnya antara 50 hingga 80 patah perkataan.',min:50,rg:'50–80'},
+  {t:'Bahagian B',m:30,open:1,ex:1,pick:1,q:'Huraikan cara menggalakkan gaya hidup sihat dalam masyarakat. Panjang karangan hendaklah tidak kurang daripada 180 patah perkataan.',min:180,rg:'minimum 180'}]}
+};
+function modal(h){const d=document.createElement('div');d.className='ov';d.innerHTML='<div class="dlg">'+h+'</div>';d.onclick=e=>{if(e.target==d)d.remove()};document.body.appendChild(d);return d}
+function lock(){modal('<div class="ctr"><div class="lockic">'+L.replace('class="l"','')+'</div><h3>Kandungan berkunci</h3><p>Ini hanya tersedia dalam versi penuh Genius Exam Bahasa Melayu (Tingkatan 1–5, 25 set simulasi, 2,670 item bank topikal).</p></div><div class="bt"><button class="ba" onclick="this.closest(\'.ov\').remove()">Tutup</button><a class="wa" target="_blank" rel="noopener" href="https://wa.me/60176016391?text=Saya%20berminat%20dengan%20Genius%20Exam%20Bahasa%20Melayu">WhatsApp</a></div>')}
+function leave(to){if(!Q){go(to);return}const d=modal('<h3>Pengesahan</h3><p>Keluar daripada latihan? Jawapan sesi ini tidak disimpan.</p><div class="bt"><button class="ba" onclick="this.closest(\'.ov\').remove()">Batal</button><button class="ya" id="yy">Ya, teruskan</button></div>');d.querySelector('#yy').onclick=()=>{d.remove();go(to)}}
+function go(v){if(Q&&v!=='res'){clearInterval(tmr);Q=null}view=v;scrollTo(0,0);draw()}
+document.querySelector('.ut').onclick=()=>leave('home');
+function draw(){app.innerHTML=({home,t2,sims,set1,quiz,res})[view]()}
+function home(){return `<div class="hero"><small>Modul Bahasa Melayu • Tingkatan 1–5</small><h1>Belajar. Latih. Skor.</h1><p>Kuasai sistem bahasa, pemahaman, penulisan dan kemahiran lisan melalui latihan serta simulasi peperiksaan.</p><div class="pills"><span>Skema + penerangan</span><span>25 set simulasi bertulis</span><span>Pemasa exam</span><span>Rekod latihan</span><span>2,670 item bank topikal</span></div></div>
+<h2 style="margin-top:8px">Pilih tingkatan</h2><div class="grid">`+[1,2,3,4,5].map(n=>{const d=n==2;return `<button class="card lv ${d?'':'lk'}" onclick="${d?"go('t2')":'lock()'}">${d?DM:LK}<div class="in"><b>0${n}</b><h3>Tingkatan ${n}</h3><span>Latihan gaya ${n<4?'UASA':'SPM'}</span></div></button>`}).join('')+`</div>
+<div class="row"><h2>Rekod prestasi</h2><button class="back" onclick="rec()">Lihat rekod</button></div><div class="card"><span class="big">${sessions.length}</span> sesi selesai</div>`}
+function rec(){modal('<h3>Rekod prestasi</h3>'+sessions.map(s=>`<p style="margin:0 0 10px"><b>${s.t}</b><br><span class="sub">${s.s}</span></p>`).join('')+'<div class="bt"><button class="ba" onclick="this.closest(\'.ov\').remove()">Tutup</button></div>')}
+const novel=`<div class="card" style="margin:12px 0"><b style="font-size:18px">Novel KOMSAS mengikut negeri</b><div>Negeri / Wilayah Persekutuan sekolah</div><select onchange="if(this.value!=='Selangor'){this.value='Selangor';lock()}">${['Selangor','Johor','Kedah','Kelantan','Melaka','Negeri Sembilan','Pahang','Perak','Perlis','Pulau Pinang','Sabah','Sarawak','Terengganu','W.P. Kuala Lumpur'].map(s=>`<option>${s}</option>`).join('')}</select><div><b>Meniti Impian</b> — Osman Ayob</div><p style="font-size:14px;margin:10px 0 0"><button class="g" onclick="lock()">${L} Latihan novel</button> Semak judul dengan guru jika sekolah menggunakan edisi yang berlainan.</p></div>`;
+function t2(){return `<button class="back" onclick="go('home')">← Utama</button><div class="hero"><small>Bahasa Melayu</small><h1>Tingkatan 2</h1><p style="margin:0">Persediaan menengah rendah • 02/1 dan 02/2</p></div>${novel}
+<h2>Simulasi peperiksaan</h2><div class="grid"><button class="card tp" onclick="go('sims')">${DM}<span class="tag">EXAM</span><h3>5 set simulasi</h3><span class="sub">Kertas 1 &amp; 2 • Cetak soalan dan skema</span></button></div>
+<h2>Latihan mengikut topik</h2><div class="grid">`+topics.map((t,i)=>{const d=i==2;return `<div><button class="card tp ${d?'':'lk'}" style="padding-top:34px" onclick="${d?"start('topic')":'lock()'}">${d?DM:LK}<div class="in"><span class="tag">TOPIK</span><h3>${t}</h3><span class="sub">30 soalan • Skema dan penerangan</span></div></button><div class="pr" style="margin-bottom:6px"><button class="sm" onclick="lock()">Cetak soalan</button><button class="sm" onclick="lock()">Cetak skema</button></div></div>`}).join('')+`</div>`}
+function sims(){return `<button class="back" onclick="go('t2')">← Menu</button><div class="hero"><small>Simulasi peperiksaan</small><h1>Tingkatan 2</h1><p style="margin:0">Pilih satu daripada 5 set latihan gaya UASA.</p></div><div class="grid">`+[1,2,3,4,5].map(n=>{const d=n==1;return `<button class="card tp ${d?'':'lk'}" style="padding-top:34px" onclick="${d?"go('set1')":'lock()'}">${d?DM:LK}<div class="in"><span class="tag">SIMULASI</span><h3>Set ${n}</h3><span class="sub">Kertas 1 dan Kertas 2</span></div></button>`}).join('')+`</div><div class="note">Set latihan; bukan kertas rasmi KPM. Skema respons terbuka ialah panduan latihan.</div>`}
+function set1(){const k=(t,m,q,k)=>`<div class="card" style="padding:14px"><h3 style="margin:0 0 8px;font-size:19px">${t}</h3><div class="sub" style="margin-bottom:10px">${m}</div><button class="g" onclick="start('${k}')">Mula simulasi</button><div style="display:grid;gap:8px;margin-top:8px"><button class="sm" style="width:auto;justify-self:start;padding:11px 14px" onclick="lock()">Cetak soalan</button><button class="sm" style="width:auto;justify-self:start;padding:11px 14px" onclick="lock()">Cetak skema</button></div></div>`;
+return `<button class="back" onclick="go('sims')">← Semua set</button><div class="hero"><small>Tingkatan 2</small><h1>Simulasi Set 1</h1></div>${novel}<div class="grid">${k('Kertas 1 • Pemahaman','90 minit · 60 markah','','k1')}${k('Kertas 2 • Penulisan','60 minit · 40 markah','','k2')}</div>`}
+function start(k){const d=defs[k];Q={k,d,i:0,ans:{},show:{},left:d.secs||0,from:view};view='quiz';if(d.secs){clearInterval(tmr);tmr=setInterval(()=>{Q.left--;const e=$('#tm');if(e)e.textContent=fmt(Q.left);if(Q.left<=0){clearInterval(tmr);finish()}},1000)}scrollTo(0,0);draw()}
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const wc=t=>(t.trim().match(/\S+/g)||[]).length;
+function quiz(){const{d,i,ans,show}=Q,q=d.qs[i],done=Object.keys(ans).filter(k=>ans[k]!==''&&ans[k]!=null).length;
+ let h=`<button class="back" onclick="leave('${Q.from}')">← Menu</button>`;
+ h=`<div class="row">${h}<b style="font-size:17px">${d.title||''}</b></div>`;
+ if(d.lab)h+=`<div style="margin:12px 0 0;font-weight:700;font-size:16px">${d.lab}</div><div id="tm" class="tm">${fmt(Q.left)}</div>`;else h+=`<div class="pr" style="margin-top:12px"><button class="sm" onclick="lock()">Cetak soalan</button><button class="sm" onclick="lock()">Cetak skema</button></div>`;
+ h+=`<div class="bar"><i style="width:${done/d.n*100}%"></i></div><div class="meta">${done}/${d.n} dijawab · Soalan ${i+1}/${d.n}</div>`;
+ if(!q)return h+`<div class="card ctr" style="padding:30px"><div class="lockic">${L.replace('class="l"','')}</div><h3 style="margin:0 0 8px">Soalan ${i+1} berkunci</h3><p class="sub">Soalan ini hanya tersedia dalam versi penuh.</p><button class="g" onclick="lock()">Dapatkan versi penuh</button></div>`+nav();
+ h+=`<div class="card q"><div class="qh"><span class="c">${q.t}</span><span class="c">${q.m} markah</span><em>${q.open?'Respons terbuka':'Objektif'}</em></div>`;
+ if(q.pick)h+=`<div class="note" style="margin-top:0">Pilih satu soalan Bahagian B sahaja.<br><button class="sm" style="width:auto;margin-top:8px;padding:10px 14px" onclick="this.textContent='Soalan dipilih ✓'">Pilih soalan ini</button></div>`;
+ if(q.stim)h+=`<div class="stim">${q.stim}</div>`;
+ h+=`<h4>${q.q}</h4>`;
+ if(q.open){const v=ans[i]||'';h+=`<textarea placeholder="Tulis jawapan atau catatan respons lisan anda di sini..." oninput="inp(this)">${v}</textarea><div class="cnt" id="cnt">${cn(q,v)}</div>`;
+  if(!q.ex){h+=`<button class="g" onclick="Q.show[${i}]=1;draw()">Semak jawapan</button>`;if(show[i])h+=`<div class="ans"><b>Jawapan / contoh jawapan</b><br>${q.a}<br><br><b>Penerangan dan panduan:</b> ${q.e}<small>Respons terbuka: semak dengan guru atau panduan kendiri.</small></div>`}}
+ else h+=q.o.map((o,j)=>`<button class="opt ${ans[i]===j?'s':''}" onclick="Q.ans[${i}]=${j};draw()"><i>${'ABCD'[j]}</i>${o}</button>`).join('');
+ return h+'</div>'+nav()}
+function cn(q,v){const w=wc(v);return w+' perkataan (anggaran)'+(q.min?` · ${w>=q.min?'Mencapai minimum':'Belum mencapai minimum'} · Had: ${q.rg}`:'')}
+function inp(t){Q.ans[Q.i]=t.value;$('#cnt').textContent=cn(Q.d.qs[Q.i],t.value);const b=$('.bar i');b.style.width=Object.keys(Q.ans).filter(k=>Q.ans[k]!=='').length/Q.d.n*100+'%'}
+function nav(){const{d,i,ans}=Q;let h=`<div class="nav"><button class="back" onclick="mv(-1)">← Sebelum</button><button class="nx" onclick="mv(1)">Seterusnya →</button></div><div class="nums">`;
+ for(let n=0;n<d.n;n++){const k=!d.qs[n];h+=`<button class="${n==i?'cur':''} ${!k&&ans[n]!==undefined&&ans[n]!==''?'dn':''} ${k?'kk':''}" onclick="jmp(${n})">${n+1}${k?L:''}</button>`}
+ return h+`</div><button class="g" onclick="finish()">Tamat &amp; semak</button>`}
+function mv(x){const n=Q.i+x;if(n<0||n>=Q.d.n)return;jmp(n)}
+function jmp(n){if(!Q.d.qs[n]){Q.i=n;draw();lock();return}Q.i=n;draw()}
+function finish(){clearInterval(tmr);const d=Q.d,a=Object.keys(Q.ans).filter(k=>Q.ans[k]!==''&&Q.ans[k]!=null).length;let ok=0,tot=d.qs.filter(q=>!q.open).length;d.qs.forEach((q,i)=>{if(!q.open&&Q.ans[i]===q.c)ok++});
+ sessions.push({t:d.title?d.title+' • Tingkatan 2':d.lab,s:a+'/'+d.n+' dijawab'});Q.res={a,ok,tot};view='res';scrollTo(0,0);draw()}
+function res(){const{d,res:r}=Q;return `<div class="hero"><small>Keputusan sesi</small><h1>${d.title||d.lab.split(' • ').slice(3).join(' • ')}</h1><p style="margin:0">${r.a}/${d.n} soalan dijawab${r.tot?` • ${r.ok}/${r.tot} betul (soalan demo)`:''}</p></div><div class="note">Ini versi demo: hanya soalan berlabel DEMO dinilai. Versi penuh menilai semua soalan dengan skema dan penerangan.</div><button class="g" onclick="Q=null;go('t2')">Kembali ke menu</button>`}
+draw();
+</script>
+</body>
+</html>
